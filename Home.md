@@ -1,0 +1,17 @@
+1.开发工具
+
+https://mp.weixin.qq.com/debug/wxadoc/dev/devtools/download.html
+
+
+2.官方API开发文档
+
+https://mp.weixin.qq.com/debug/wxadoc/dev/api/
+
+
+3.基础：
+
+1）ES6教程：http://es6.ruanyifeng.com/
+
+2）小程序教程：https://www.w3cschool.cn/weixinapp/9wou1q8j.html
+
+3）小程序组件化开发框架：https://github.com/Tencent/wepy
