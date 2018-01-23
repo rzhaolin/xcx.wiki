@@ -15,3 +15,7 @@ https://mp.weixin.qq.com/debug/wxadoc/dev/api/
 2）小程序教程：https://www.w3cschool.cn/weixinapp/9wou1q8j.html
 
 3）小程序组件化开发框架：https://github.com/Tencent/wepy
+
+4.学习资料
+
+https://github.com/justjavac/awesome-wechat-weapp
